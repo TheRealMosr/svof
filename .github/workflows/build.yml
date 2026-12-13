@@ -332,6 +332,9 @@ jobs:
       - name: check the trigger catalog is current
         run: python tools/trigger_catalog.py
 
+      - name: check NameDB HONOURS reply patterns
+        run: python tools/test_namedb_honors.py
+
       # Gate 1.991. Afflictions a player defines: svo.affcures reads the
       # game's Cure(s) text and svo.basicaff builds a dictionary entry from
       # it. Runs the real loaders (tools/svof_world.lua) and checks each built
