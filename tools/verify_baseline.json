@@ -3273,6 +3273,16 @@
       "text": "Trigger  svo (fishdist) svo Fishing Distance by Trilliana/fish! [highlightFg]"
     },
     {
+      "id": "item|Trigger|svo (namedb)|Data Capture/Honors on a person/Honors/Age|patterns",
+      "digest": "1be3813ba05428c1",
+      "text": "Trigger  svo (namedb) Data Capture/Honors on a person/Honors/Age [patterns]"
+    },
+    {
+      "id": "item|Trigger|svo (namedb)|Data Capture/Honors on a person/Honors|patterns",
+      "digest": "a6e60ad3092803cb",
+      "text": "Trigger  svo (namedb) Data Capture/Honors on a person/Honors [patterns]"
+    },
+    {
       "id": "item|Trigger|svo (namedb)|Data Capture/Lists/City-House-Order enemies|colorTriggerFgColor",
       "digest": "ae8471e78ca5a992",
       "text": "Trigger  svo (namedb) Data Capture/Lists/City-House-Order enemies [colorTriggerFgColor]"
